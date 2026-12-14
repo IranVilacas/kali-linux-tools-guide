@@ -1,0 +1,29 @@
+# Arquivos de laboratório e capturas — nunca versionar
+*.pcap
+*.pcapng
+*.cap
+*.img
+*.iso
+*.vdi
+*.vmdk
+*.ova
+*.mem
+*.raw
+*.E01
+
+# Saídas de ferramentas e relatórios com dados do laboratório
+resultados/
+relatorios-locais/
+*.log
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Credenciais e chaves — jamais commitar
+.env
+*.key
+*.pem
+id_rsa*
