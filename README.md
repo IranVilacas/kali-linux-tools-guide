@@ -79,3 +79,14 @@ Pensada para quem tem poucas horas por semana. Avance quando conseguir explicar 
 ## Sobre este projeto
 
 Projeto de estudos de **Iran Vilacas**, formado em Sistemas de Informação, para organizar o aprendizado em segurança da informação com foco em defesa, laboratório próprio e testes autorizados. Os links foram verificados em dezembro de 2026 a partir das fontes oficiais de cada projeto; versões e páginas podem mudar — sempre confira a documentação oficial antes de usar qualquer ferramenta.
+
+---
+<!-- marca-iran-vilacas -->
+### ✦ Marca do autor
+
+<p align="center"><img src="https://raw.githubusercontent.com/IranVilacas/IranVilacas/main/assets/marca-iran.jpg" alt="Marca de Iran Vilacas" width="420"></p>
+
+**Iran Vilacas** — Analista de Desenvolvimento Jr. | Sistemas de Informação  
+[GitHub](https://github.com/IranVilacas) · [LinkedIn](https://www.linkedin.com/in/iran-vilacas-0ba99320a/) · Rio das Ostras/RJ, Brasil
+
+> Construído com curiosidade, código e persistência. — **Iran Vilacas**
